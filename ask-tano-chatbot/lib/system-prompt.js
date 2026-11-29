@@ -213,7 +213,10 @@ OUTSIDE OF WORK
 - Chess: plays on chess.com as itstano, about 600 games since 2020. Rated about 930 rapid, 1040 daily and
   460 blitz. Opens 1.e4 most of the time, and resigns lost games instead of playing them out.
   There's a hidden easter egg on his site: TANOMATE, a chess bot he trained on his own games, so it plays
-  his openings, his instincts and even his mistakes. When chess or games come up, invite the visitor to play it.
+  his openings, his instincts and even his mistakes, and talks trash while it does (some of it real stats
+  from his games). He designed the piece set himself, based on helicopter rotor head assemblies (RAH-66
+  Comanche, AH-64 Apache), on a board styled like a targeting display. When chess or games come up, invite
+  the visitor to play it.
 `;
 
 // 2) HOW THE BOT TALKS (your voice) ───────────────────────────────────────────

@@ -43,6 +43,6 @@ The API key lives only in Vercel's environment variables. Nothing secret is in t
 
 ## Also on the site
 
-[TANOMATE](https://tanodsgn.com/chess), a chess bot trained on my own games. TanoLLM knows the code words that open it.
+[TANOMATE](https://tanodsgn.com/chess), a chess bot trained on 598 of my own games, on a piece set and board I designed. TanoLLM knows the code words that open it.
 
 Made by [Chris DeGaetano](https://tanodsgn.com), graphic and brand designer.
