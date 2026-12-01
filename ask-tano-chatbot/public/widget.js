@@ -127,7 +127,7 @@
     /* no fades on anything that glitches, so the flicker stays a hard cut */
     .tools button, .tools svg, .tools svg *, .dot, .launcher, .launcher::after, .send, .send svg, .send svg * { transition: none; }
 
-    button { all: unset; cursor: pointer; }
+    button { all: unset; cursor: var(--tano-cursor, pointer); }
     button:focus-visible { outline: 1px solid var(--fg); outline-offset: 2px; }
 
     /* Launcher pill */
@@ -291,7 +291,7 @@
     textarea::placeholder { color: var(--mute); }
     .send { width: 32px; height: 32px; display: grid; place-items: center; color: var(--fg);
             border-radius: ${RADIUS}; flex: none; }
-    .send:disabled { color: var(--mute); opacity: .6; cursor: default; }
+    .send:disabled { color: var(--mute); opacity: .6; cursor: var(--tano-cursor, default); }
 
     /* Phones: full screen, slides up from the bottom */
     @media (max-width: ${MOBILE_BREAK}px) {
