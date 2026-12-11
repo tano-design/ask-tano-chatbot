@@ -39,11 +39,16 @@
   var SLIDE_MS = 380;                 // phone slide-up / slide-down time, in milliseconds
   var MOBILE_BREAK = 768;             // below this screen width: no floating pill, overlay goes full width
   var RADIUS = "0";                   // corner rounding of pill, input and buttons: "0" = rectangular
-  var BRAND_FONT = '"Monument Grotesk", "Monument Grotesk Variable", "ABC Monument Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif';
+  // "Monument Grotesk Variable" is the web font tanodsgn.com itself loads from Cargo, so every visitor gets the same file.
+  // It goes first on purpose: a desktop copy of Monument Grotesk installed on your own computer has much taller
+  // built-in spacing above the letters (that was the extra room and the extra-tall typing cursor in the input).
+  var BRAND_FONT = '"Monument Grotesk Variable", "Monument Grotesk", "ABC Monument Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif';
 
   // The "TanoLLM" title in the panel header.
-  // TITLE_FONT tries Monument Grotesk Mono first; if your Cargo site doesn't load it, it falls back to BRAND_FONT.
-  var TITLE_FONT = '"Monument Grotesk Mono", "ABC Monument Grotesk Mono", "Monument Grotesk Mono Variable", ' + BRAND_FONT;
+  // The site's variable Monument Grotesk has a built-in mono dial (0 = regular, 1 = full mono).
+  // TITLE_MONO 0.5 is the semi-mono look of the title and pill, same widths as the desktop Monument Grotesk Mono.
+  var TITLE_FONT = BRAND_FONT;
+  var TITLE_MONO = 0.5;
   var TITLE_UPPERCASE = true;         // true = TANOLLM, false = TanoLLM
   var TITLE_SIZE = "1.1rem";
   var TITLE_WEIGHT = "700";          // 700 = bold, 400 = regular
@@ -55,7 +60,7 @@
   var GREETING_SIZE = "1.6rem";       // "What's up? I'm TanoLLM."
 
   // Nudges the text inside the input box up (positive) or down (negative) to center it.
-  var INPUT_TEXT_NUDGE = 5;           // in pixels
+  var INPUT_TEXT_NUDGE = 0;           // in pixels (0 = letters centered in the box with the site font)
 
   // Phone-only versions of the nudges above (phones render fonts a little differently).
   // Positive moves up, negative moves down, half pixels work.
@@ -81,6 +86,13 @@
   var Q_TEXT_NUDGE = 1;               // in pixels
 
   var GAP_ABOVE_INPUT = 32;           // space between the last line of the conversation and the input box, in pixels
+
+  // Film grain on the open chat, copied from the site's grain (film grain v3) so the panel blends in.
+  // It only shows when the site's own <tano-grain> is on the page, flickers in step with it,
+  // holds still wherever the site's grain holds still (slower computers, battery saver, background tab),
+  // and is off on phones, like the site's. Set to false to turn it off.
+  var GRAIN = true;
+  var GRAIN_OPACITY = .35;            // same as the site's grain           // space between the last line of the conversation and the input box, in pixels
 
   var GREETING = "What's up? I'm " + NAME + ".";
   // Project cards: when the bot talks about one of these, a clickable card shows under the answer.
@@ -136,7 +148,7 @@
       display: inline-flex; align-items: center; gap: 10px;
       background: var(--pill-bg); color: var(--pill-fg); border: 1px solid var(--pill-line);
       padding: 12px 16px 12px 14px; border-radius: ${RADIUS};
-      font: 500 ${PILL_SIZE}/1 ${PILL_FONT}; letter-spacing: ${TITLE_TRACKING}; word-spacing: .12em; text-transform: uppercase;
+      font: 500 ${PILL_SIZE}/1 ${PILL_FONT}; font-variation-settings: "MONO" ${TITLE_MONO}; letter-spacing: ${TITLE_TRACKING}; word-spacing: .12em; text-transform: uppercase;
     }
     /* Glitch hover, same as the buttons on tanodsgn.com (.button-14) */
     .launcher, .send { position: relative; overflow: hidden; }
@@ -236,8 +248,33 @@
     .panel[hidden] { display: none; }
     @keyframes slide { from { opacity: 0; transform: translateX(${SIDE === "left" ? "-12px" : "12px"}) } to { opacity: 1; transform: none } }
 
+    /* Film grain: same tile, size, blend and jumps as the site's <tano-grain>. The layer starts 240px
+       above and left of the screen edge, exactly like the site's, so the noise lines up across the panel edge. */
+    .grain { display: none; position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden;
+             opacity: ${GRAIN_OPACITY}; mix-blend-mode: overlay; contain: strict; }
+    .wrap.grain-on .grain { display: block; }
+    .grain i { position: absolute; top: -240px; left: -240px; right: -240px; bottom: -240px;
+               background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+               background-size: 240px 240px; will-change: transform;
+               animation: tano-grain .35s steps(1) infinite; }
+    @keyframes tano-grain {
+      0%   { transform: translate(0, 0); }
+      10%  { transform: translate(-97px, 53px); }
+      20%  { transform: translate(131px, -71px); }
+      30%  { transform: translate(-43px, -149px); }
+      40%  { transform: translate(167px, 89px); }
+      50%  { transform: translate(-151px, 17px); }
+      60%  { transform: translate(61px, 137px); }
+      70%  { transform: translate(-119px, -109px); }
+      80%  { transform: translate(23px, -37px); }
+      90%  { transform: translate(109px, 163px); }
+      100% { transform: translate(0, 0); }
+    }
+    .wrap.tg-still .grain i, .wrap.tg-paused .grain i { animation-play-state: paused; }
+    @media (max-width: 767px) { .grain { display: none !important; } }
+
     header { display: flex; align-items: center; justify-content: space-between; flex: none; padding-bottom: ${HEADER_GAP}px; }
-    .title { display: flex; align-items: center; gap: 9px; font-family: ${TITLE_FONT}; font-size: ${TITLE_SIZE}; font-weight: ${TITLE_WEIGHT};
+    .title { display: flex; align-items: center; gap: 9px; font-family: ${TITLE_FONT}; font-variation-settings: "MONO" ${TITLE_MONO}; font-size: ${TITLE_SIZE}; font-weight: ${TITLE_WEIGHT};
              letter-spacing: ${TITLE_TRACKING}; text-transform: ${TITLE_UPPERCASE ? "uppercase" : "none"}; }
     .tools { display: flex; gap: 14px; color: var(--mute); }
     .tools button { width: 20px; height: 20px; display: grid; place-items: center; }
@@ -266,7 +303,7 @@
             border-radius: ${RADIUS}; color: var(--fg); text-decoration: none; }
     .card img { width: 96px; aspect-ratio: 16 / 9; object-fit: cover; display: block; flex: none; border-radius: ${RADIUS}; }
     .card .ct { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-    .card .cn { font-family: ${TITLE_FONT}; font-weight: ${TITLE_WEIGHT}; text-transform: uppercase; letter-spacing: ${TITLE_TRACKING};
+    .card .cn { font-family: ${TITLE_FONT}; font-variation-settings: "MONO" ${TITLE_MONO}; font-weight: ${TITLE_WEIGHT}; text-transform: uppercase; letter-spacing: ${TITLE_TRACKING};
                 font-size: .85em; line-height: 1.1; }
     .card .cv { color: var(--mute); font-size: .85em; line-height: 1.1; }
     .card:hover { background: var(--field); }
@@ -317,6 +354,7 @@
     .inline .panel { position: relative; top: auto; bottom: auto; left: auto; right: auto; z-index: auto;
                      width: 100%; min-width: 0; height: var(--inline-h, 75vh); padding: 0; animation: none; }
     .inline .launcher, .inline .x { display: none; }
+    .inline .grain { display: none !important; } /* in the page, the site's own grain already covers it */
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
   `;
 
@@ -339,6 +377,7 @@
     '      <textarea rows="1" maxlength="600" placeholder="' + esc(PLACEHOLDER) + '" aria-label="Your message"></textarea>' +
     '      <button class="send" type="submit" aria-label="Send" disabled>' + ICON_SEND + "</button>" +
     "    </form>" +
+    '    <div class="grain" aria-hidden="true"><i></i></div>' +
     "  </aside>" +
     '  <button class="launcher" aria-expanded="false"><span class="dot"></span><span class="trim">' + esc(LABEL) + "</span></button>" +
     "</div>";
@@ -468,6 +507,7 @@
     launcher.setAttribute("aria-expanded", String(open));
     save();
     if (open) {
+      syncGrain();
       if (!log.children.length) start();
       if (!touch) setTimeout(function () { input.focus(); }, 50); // phones: don't throw the keyboard up over the slide
     } else if (fromKeyboard) {
@@ -789,6 +829,25 @@
     wrapEl.classList.toggle("light", light);
   }
   syncTheme();
+
+  // Film grain: mirror the site's grain. Shown only if the site has one, paused when the site's is paused
+  // (html.tg-still on slower computers, html.tg-paused in a background tab), and started on the same frame.
+  function syncGrain() {
+    var site = GRAIN && document.querySelector("tano-grain");
+    var cls = document.documentElement.classList;
+    wrapEl.classList.toggle("grain-on", !!site);
+    wrapEl.classList.toggle("tg-still", cls.contains("tg-still"));
+    wrapEl.classList.toggle("tg-paused", cls.contains("tg-paused"));
+    if (!site || panel.hidden || !site.getAnimations) return;
+    try {
+      var theirs = site.getAnimations()[0], ours = $(".grain i").getAnimations()[0];
+      if (theirs && ours && theirs.currentTime != null) ours.currentTime = theirs.currentTime;
+    } catch (e) {}
+  }
+  new MutationObserver(function () { syncGrain(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  // The site adds its grain when the page finishes loading, which can be after the chat reopens itself.
+  if (document.readyState !== "complete") window.addEventListener("load", function () { setTimeout(syncGrain, 0); });
+
   new MutationObserver(syncTheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 
   var reopen = restore();
