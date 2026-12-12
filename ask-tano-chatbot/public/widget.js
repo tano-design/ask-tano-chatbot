@@ -72,18 +72,18 @@
   var MOBILE_TAP_SIZE = 40;           // tap area of the X and refresh buttons on phones, in pixels
 
   // Nudges the pink dot up (positive) or down (negative) to center it on the text.
-  var DOT_NUDGE = -0.5;               // on the "Ask TanoLLM" button, in pixels
-  var TITLE_DOT_NUDGE = 2.5;          // next to "TanoLLM" at the top of the overlay, in pixels
+  var DOT_NUDGE = 0;                  // on the "Ask TanoLLM" button, in pixels
+  var TITLE_DOT_NUDGE = 0.5;          // next to "TanoLLM" at the top of the overlay, in pixels
 
   // Launcher pill text. PILL_TEXT_NUDGE moves the label down (positive) or up (negative)
   // so the top and bottom padding look equal.
   var PILL_FONT = TITLE_FONT;         // mono, same as the title
   var PILL_SIZE = TITLE_SIZE;        // same size as the TANOLLM title
-  var PILL_TEXT_NUDGE = 2;            // in pixels
+  var PILL_TEXT_NUDGE = 0;            // in pixels
 
   // Your question bubble. Q_TEXT_NUDGE moves the text down (positive) or up (negative) inside it.
   var Q_PADDING = 14;                 // in pixels, all sides
-  var Q_TEXT_NUDGE = 1;               // in pixels
+  var Q_TEXT_NUDGE = -1;              // in pixels
 
   var GAP_ABOVE_INPUT = 32;           // space between the last line of the conversation and the input box, in pixels
 
