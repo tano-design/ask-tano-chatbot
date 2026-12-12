@@ -64,8 +64,8 @@
 
   // Phone-only versions of the nudges above (phones render fonts a little differently).
   // Positive moves up, negative moves down, half pixels work.
-  var MOBILE_TITLE_DOT_NUDGE = 0.5;   // purple dot next to TANOLLM
-  var MOBILE_INPUT_TEXT_NUDGE = 1;    // "Ask about Chris..." text inside the input box
+  var MOBILE_TITLE_DOT_NUDGE = 0;     // purple dot next to TANOLLM
+  var MOBILE_INPUT_TEXT_NUDGE = 0;    // "Ask about Chris..." text inside the input box
   // Your mobile icon, found by its Cargo image id, so it works without any link or class on it.
   // If you swap the icon image, copy the new hash="..." from Cargo's code view into here.
   var ICON_SELECTOR = 'media-item[hash="Y3244933181303926924160182603586"]';
