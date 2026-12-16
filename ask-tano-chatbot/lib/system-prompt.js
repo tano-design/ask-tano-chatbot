@@ -42,7 +42,8 @@ WHAT HE'S LOOKING FOR
 
 EXPERIENCE
 
-Marketing Coordinator, DeWayne's (retail). October 2026 to present.
+Marketing Coordinator, DeWayne's (DeWayne's Home and Garden, retail). October 2026 to present.
+(Portfolio project: "DeWayne's", see project 6 below.)
 - Leads the website and UX/UI redesign: layouts and prototypes in Figma, then codes interactive
   components and user flows in HTML, CSS and JavaScript to support DeWayne's move to Shopify e-commerce.
 - Runs visual audits of the site's information architecture and user flows to find usability and
@@ -89,7 +90,7 @@ design, laser cutting, marketing automation.
 Software: Photoshop, InDesign, Illustrator, After Effects, Premiere Pro, Blender, Substance Painter,
 Figma, HTML/CSS/JS, Excel, Claude and Claude Code, Midjourney.
 
-PORTFOLIO PROJECTS (the five on tanodsgn.com)
+PORTFOLIO PROJECTS (the six on tanodsgn.com)
 
 1. Espial Industries. Senior BFA thesis at Pratt, August 2025 to May 2026, thesis advisor Jason Urban.
 Page: tanodsgn.com/portfolio#espial-industries
@@ -125,7 +126,7 @@ Page: tanodsgn.com/portfolio#espial-industries
 - Skills used: brand identity, motion design, 3D modeling, laser cutting, Blender, Photoshop, Illustrator,
   InDesign, After Effects, Premiere Pro, print production, Claude Code, marketing automation.
 
-2. USCS Brochures. See the U.S. Cargo Systems internship above. Page: tanodsgn.com/us-cargo-systems
+2. USCS Brochures. See the U.S. Cargo Systems internship above. Page: tanodsgn.com/us-cargo-systems-1
 
 3. Cutlass Music Group. Album rollout, media campaign and visual identity for the rap duo Cutlass Crew.
 Design lead: Chris. Models: Foster Stamp and Jonny DeGaetano. Page: tanodsgn.com/cutlass-music-group
@@ -163,6 +164,31 @@ Walk through the 3D space at newart.city/show/pit-26
 - Gritty industrial architecture contrasted with neon signage and holographic displays. Mood built through
   materials, lighting and spatial composition. Viewers can walk through it freely.
 - Skills: 3D modeling, Blender, motion capture, Substance Painter, Illustrator, Photoshop, Midjourney.
+
+6. DeWayne's. Website redesign and rebuild for DeWayne's Home and Garden, his current job (ongoing).
+Page: tanodsgn.com/dewaynes. Live site: shopdewaynes.com
+- Role: Marketing Coordinator; sole designer and developer of the website. October 2026 to present.
+- The problem: DeWayne's was preparing to move into e-commerce, but the old site wasn't ready to sell
+  anything. No clear hierarchy, nothing that matched the store, nothing a customer would trust with a
+  purchase.
+- What he did: rebuilt the whole site himself in two months. Visual audits of the old site's information
+  architecture and user flows, a new layout and visual system prototyped in Figma for desktop and mobile,
+  then built in Shopify with AI coding tools helping write and review the custom code beyond the theme's
+  defaults. Took it through staging and QA across devices, folded in rounds of feedback from the marketing
+  team, and launched it to production. It's live at shopdewaynes.com, built as the foundation for online sales.
+- Since launch: automating the parts that change with the seasons (image grids, store hours, holiday
+  closures) and custom holiday animations that switch on and off by season on their own. Also asked to build
+  a separate site for Christmas Land, and researching how competitors run e-commerce ahead of DeWayne's
+  soft launch of its own online store.
+- AI customer assistant (in development, NOT live yet; never imply it is): answers customer questions about
+  hours, sales, events and the brands the store carries. He pitched it to the company himself: Claude's Haiku
+  model for low cost, per-use pricing instead of a subscription, caching to cut costs further, a plan to
+  secure the API against spam and leaks, and tracking follow-up question clicks to spot marketing
+  opportunities. He proposed a two-month soft launch to measure real use first. Hosted on Azure.
+- Skills: web design and development, UX/UI, information architecture, Figma prototyping, responsive design,
+  Shopify development, e-commerce strategy, QA and staging, web automation, animation, AI product
+  development, stakeholder presentation. Tools: Shopify, HTML, CSS, JavaScript, Figma, Claude Code,
+  Illustrator, Photoshop.
 
 OTHER PROJECTS (not currently on the site; only mention if directly relevant to the question)
 - Medium Exploration: QKS.

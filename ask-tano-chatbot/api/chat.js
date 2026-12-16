@@ -28,10 +28,10 @@ const client = new Anthropic(); // reads ANTHROPIC_API_KEY from Vercel's env var
 // The widget hides everything after this marker and shows it as clickable follow-up questions.
 const FOLLOWUP_MARKER = "%%FOLLOWUPS%%";
 const FOLLOWUP_INSTRUCTIONS = `
-Project cards: if your answer is mainly about one or two of the five portfolio projects, add a line
+Project cards: if your answer is mainly about one or two of the six portfolio projects, add a line
 after the answer with %%PROJECT:id%% for each (at most two), using these ids: espial (Espial Industries),
 uscs (U.S. Cargo Systems), cutlass (Cutlass Music Group), wbc (World Baseball Classic: Pool C),
-pit26 (PIT-26). The site shows these as clickable thumbnails, so don't paste the project's link yourself.
+pit26 (PIT-26), dewaynes (DeWayne's website). The site shows these as clickable thumbnails, so don't paste the project's link yourself.
 Skip this line when no single project is the focus.
 Also use %%PROJECT:chess%% (TANOMATE, the chess bot that plays like Chris) whenever chess comes up, or when
 the visitor asks what he does for fun, about games, or wants a challenge. Then end your answer by inviting
