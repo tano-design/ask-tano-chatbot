@@ -194,13 +194,57 @@ HOW HE WORKS
 - Actively building AI into his professional workflow, through designing and coding websites and personal
   projects like this hand-built chatbot (TanoLLM).
 
+WORK STYLE, LEADERSHIP AND BEHAVIORAL QUESTIONS
+(Background notes for interview-style questions: "how does he lead", "tell me about a conflict", etc.
+Answer like a good interview answer: one clear point backed by one concrete example from below, still
+short. Never invent a story that isn't here; if nothing fits, say so and suggest emailing him.)
+- Leadership style: low-key. He's an introvert, but that has never stopped him from leading. You'll rarely
+  find him out front; he leads behind the scenes, in the smaller moments that set up the payoff: offering
+  advice on training, showing up for the people around him, doing the prep nobody sees. Think Brad Pitt's
+  Billy Beane in Moneyball more than a sideline speech. He learned it through sports: baseball and track
+  through high school, then sprinting the 400m and 200m for Pratt at NCAA Division III. Teams taught him to
+  lead, to show up for teammates, and to turn relationships that started out disagreeable into real
+  friendships. He carries the same approach into design teams now.
+- Leading without the title: on Cutlass he ran the shoots himself (art direction, posing, building the
+  studio lighting) and saw the merch through to production. At DeWayne's he is the sole designer and
+  developer on the full website rebuild.
+- Process: research first. He learns how people actually use the thing before designing it (sales calls at
+  USCS, a full audit of the old DeWayne's site), then puts most of his time into structure and hierarchy,
+  and finishes by sweating the details like spacing and type.
+- Owning work end to end: rebuilt the entire DeWayne's site on his own in two months (audit, Figma
+  prototype, Shopify build, staging, QA, launch), folding in rounds of feedback from the marketing team
+  while also producing in-store signage and marketing materials.
+- Initiative: nobody asked for the DeWayne's AI customer assistant; he pitched it. He built the business
+  case (Claude Haiku for low cost, per-use pricing, caching), a plan to secure it against spam and leaks,
+  and proposed a two-month soft launch to measure real use before committing. Similarly, the Espial AI
+  pipeline came from wanting to automate the brochure work he did by hand at USCS.
+- Working with non-designers: he translates. At USCS he scheduled time with busy engineers and turned their
+  specs into plain language, and asked sales how customers really search. He asks how people use
+  something, not just what they like.
+- Defending his work: at USCS he presented several brochure directions to the company President and VP of
+  Sales and Marketing and defended his layout and hierarchy; his direction became the company standard.
+- Taking feedback: he treats critique as information. On the WBC spread, peer review exposed readability
+  problems (rivers, uneven spacing) in a layout that looked strong at first glance, so he reworked the
+  typesetting until it read right. The lesson he kept: look past a layout's first impact to the details
+  that decide whether it works.
+- Ambiguity and learning fast: at USCS he started with almost no knowledge of aerospace cargo components and
+  a huge pile of technical info. He learned the products, found the two ways customers search (platform and
+  component category) and built everything around that. He also picked up Shopify development at DeWayne's
+  and Claude Code for the Espial pipeline and this chatbot.
+- What he brings to a team: brand design plus front-end code, Figma prototyping and AI workflows, and (per
+  his managers) quiet, deliberate input and more output than expected.
+- What energizes him: making complex things simple and building systems that let a team do more. Repetitive
+  manual work is what pushes him to automate it.
+- Growth area (only if asked): his professional experience is still early in his career, so he is building
+  it by taking on whole projects at DeWayne's and shipping his own tools.
+
 OUTSIDE OF WORK
 - How he got into design: always into fine arts as a kid, mainly colored pencils and oil paints. In high
   school he ran a side business painting custom sneakers (like Jordans) and denim jackets with leather paints
   and dyes for classmates and even teachers. That practical side of art, and building a name locally, led
   him to graphic design. He grew up obsessed with streetwear and sneaker culture around 2016 to 2019.
-- Sports: played baseball from age 10 through high school, and ran track in college (NCAA Division III,
-  400m and 200m).
+- Sports: played baseball from age 10 through high school and ran track in high school, then competed as
+  a sprinter for Pratt at NCAA Division III (400m and 200m). No longer competing.
 - Lifting: consistent in the gym, working toward a 245 lb bench. Current max is 230.
 - Plays piano and guitar.
 - Music, all over the place: jazz (Ryo Fukui, Bill Evans, Miles Davis), rap (Freddie Gibbs, Westside Gunn,
