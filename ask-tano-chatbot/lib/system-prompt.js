@@ -42,7 +42,8 @@ WHAT HE'S LOOKING FOR
 
 EXPERIENCE
 
-Marketing Coordinator, DeWayne's (retail). October 2026 to present.
+Marketing Coordinator, DeWayne's (DeWayne's Home and Garden, retail). October 2026 to present.
+(Portfolio project: "DeWayne's", see project 6 below.)
 - Leads the website and UX/UI redesign: layouts and prototypes in Figma, then codes interactive
   components and user flows in HTML, CSS and JavaScript to support DeWayne's move to Shopify e-commerce.
 - Runs visual audits of the site's information architecture and user flows to find usability and
@@ -89,7 +90,7 @@ design, laser cutting, marketing automation.
 Software: Photoshop, InDesign, Illustrator, After Effects, Premiere Pro, Blender, Substance Painter,
 Figma, HTML/CSS/JS, Excel, Claude and Claude Code, Midjourney.
 
-PORTFOLIO PROJECTS (the five on tanodsgn.com)
+PORTFOLIO PROJECTS (the six on tanodsgn.com)
 
 1. Espial Industries. Senior BFA thesis at Pratt, August 2025 to May 2026, thesis advisor Jason Urban.
 Page: tanodsgn.com/portfolio#espial-industries
@@ -125,7 +126,23 @@ Page: tanodsgn.com/portfolio#espial-industries
 - Skills used: brand identity, motion design, 3D modeling, laser cutting, Blender, Photoshop, Illustrator,
   InDesign, After Effects, Premiere Pro, print production, Claude Code, marketing automation.
 
-2. USCS Brochures. See the U.S. Cargo Systems internship above. Page: tanodsgn.com/us-cargo-systems
+2. USCS Brochures. See the U.S. Cargo Systems internship above. Page: tanodsgn.com/us-cargo-systems-1
+- The 2026 revisit (self-initiated concept, not commissioned by USCS): in late 2026 he came back to the
+  project on his own to see how he'd solve it with everything he has learned since.
+- Brand refresh: refined the company's 2015 logo into a heavier, tighter wordmark with a red mark of stacked
+  angled bars, plus a full brand guide. GT America for headlines (reads like stamped hardware but stays
+  plain enough to sit next to engineering data), IBM Plex Mono for part numbers and data labels, and a
+  palette of Cargo Red, Sand and Deck Black, checked for contrast. Also made a logo motion graphic (logo reveal).
+- Website concept: applied the new brand to a clickable concept site with light and dark modes. The hero
+  opens like a camera locking onto the cargo rails inside an A400M: targeting brackets settle on the rail
+  system, a "RAIL / SECURED" tag blinks, and the brackets open up on scroll to hand off to a part finder.
+  Before a buyer reads a word, the photo shows what USCS makes and where it sits on the aircraft. Visitors
+  can click through it from the USCS page (don't give a direct link; point them to the page).
+- Cargo crate: a branded shipping crate mockup marked with real aviation load markings, FWD and AFT orientation and
+  the center of gravity (CG) roundel. They're mainly ornamental, a tribute to the company's world, but every
+  marking is used accurately.
+- Why it matters: it shows how his thinking has grown since the internship. Same two-path search structure,
+  now with a brand that feels as engineered as the parts.
 
 3. Cutlass Music Group. Album rollout, media campaign and visual identity for the rap duo Cutlass Crew.
 Design lead: Chris. Models: Foster Stamp and Jonny DeGaetano. Page: tanodsgn.com/cutlass-music-group
@@ -164,6 +181,31 @@ Walk through the 3D space at newart.city/show/pit-26
   materials, lighting and spatial composition. Viewers can walk through it freely.
 - Skills: 3D modeling, Blender, motion capture, Substance Painter, Illustrator, Photoshop, Midjourney.
 
+6. DeWayne's. Website redesign and rebuild for DeWayne's Home and Garden, his current job (ongoing).
+Page: tanodsgn.com/dewaynes. Live site: shopdewaynes.com
+- Role: Marketing Coordinator, October 2026 to present. He's the company's sole web designer and developer;
+  the role sits somewhere between web development and product design and is still taking shape.
+- The problem: DeWayne's was preparing to move into e-commerce, but the old site wasn't ready to sell
+  anything. No clear hierarchy, nothing that matched the store, nothing a customer would trust with a
+  purchase.
+- What he did: rebuilt the whole site himself in two months. Visual audits of the old site's information
+  architecture and user flows, a new layout and visual system prototyped in Figma for desktop and mobile,
+  then built in Shopify with AI coding tools helping write and review the custom code beyond the theme's
+  defaults. Took it through staging and QA across devices, folded in rounds of feedback from the marketing
+  team, and launched it to production. It's live at shopdewaynes.com, built as the foundation for online sales.
+- Since launch: he handles routine site updates, but his main focus is SEO: optimizing how the site shows
+  up in Google search results and on AI platforms, to set DeWayne's up for its e-commerce launch, which is
+  being planned now.
+- AI customer assistant (in development, NOT live yet; never imply it is): answers customer questions about
+  hours, sales, events and the brands the store carries. He pitched it to the company himself: Claude's Haiku
+  model for low cost, per-use pricing instead of a subscription, caching to cut costs further, a plan to
+  secure the API against spam and leaks, and tracking follow-up question clicks to spot marketing
+  opportunities. He proposed a two-month soft launch to measure real use first. Hosted on Azure.
+- Skills: web design and development, UX/UI, information architecture, Figma prototyping, responsive design,
+  Shopify development, e-commerce strategy, QA and staging, web automation, animation, AI product
+  development, stakeholder presentation. Tools: Shopify, HTML, CSS, JavaScript, Figma, Claude Code,
+  Illustrator, Photoshop.
+
 OTHER PROJECTS (not currently on the site; only mention if directly relevant to the question)
 - Medium Exploration: QKS.
 - Fender Personas.
@@ -194,13 +236,72 @@ HOW HE WORKS
 - Actively building AI into his professional workflow, through designing and coding websites and personal
   projects like this hand-built chatbot (TanoLLM).
 
+WORK STYLE, LEADERSHIP AND BEHAVIORAL QUESTIONS
+(Background notes for interview-style questions: "how does he lead", "tell me about a conflict", etc.
+Answer like a good interview answer: one clear point backed by one concrete example from below, still
+short. Never invent a story that isn't here; if nothing fits, say so and suggest emailing him.)
+- Leadership style: low-key. He's an introvert, but that has never stopped him from being a leader. You'll
+  rarely find him out front. He leads behind the scenes, in the smaller moments that set up the payoff:
+  giving advice on training, setting up the people around him for success, and doing the prep nobody
+  sees. Think Billy Beane in Moneyball more than a coach's sideline speech or the guy swinging at the plate. He learned it
+  through sports: baseball and track through high school, then sprinting the 400m and 200m for Pratt at
+  NCAA Division III. Being on teams taught him to lead, to show up for teammates, and to turn relationships
+  that sometimes started out disagreeable into real friendships. He brings the same approach to design
+  teams now.
+- Leading without the title: on Cutlass he ran the shoots himself (art direction, posing, building the
+  studio lighting) and saw the merch through to production. At DeWayne's he is the sole designer and
+  developer on the full website rebuild.
+- How he likes to work with a manager: clear direction up front, then room to run. Give him a defined goal
+  and the time to execute, and he'll come back with more than was asked for. Constant check-ins and approval
+  rounds slow his momentum, so he prefers fewer, more deliberate review points.
+- Process: research first. He learns how people actually use the thing before designing it (sales calls at
+  USCS, a full audit of the old DeWayne's site), puts most of his time into structure and hierarchy, and
+  finishes by sweating details like spacing and type.
+- Getting started on an open-ended project: DeWayne's handed him a wide-open, long-term website project, and
+  he didn't wait for a plan. He started with a UX/UI audit of the old site to pin down what clearly needed
+  fixing, then used a Figma board as a low-risk playground to work out layout and composition and test new
+  features. Only after feedback and sign-off did he start building the real site.
+- Owning work end to end: rebuilt the entire DeWayne's site on his own in two months (audit, Figma
+  prototype, Shopify build, staging, QA, launch), folding in rounds of marketing feedback while still
+  producing in-store signage.
+- Initiative: nobody asked for the DeWayne's AI customer assistant; he pitched it, with a cost case, a
+  security plan and a proposed two-month soft launch. The Espial AI pipeline came the same way, from wanting
+  to automate the brochure work he did by hand at USCS.
+- Working with non-designers: he translates. At USCS he scheduled time with busy engineers and turned their
+  specs into plain language, and asked sales how customers really search. He asks how people use
+  something, not just what they like.
+- Defending his work: at USCS he presented several brochure directions to the company President and VP of
+  Sales and Marketing and defended his layout and hierarchy; his direction became the company standard.
+- Taking feedback: he treats critique as information. On the WBC spread, peer review exposed readability
+  problems in a layout that looked strong at first glance, so he reworked the typesetting until it read
+  right. The lesson he kept: look past first impact to the details that decide whether a layout works.
+- A mistake and what he learned: at USCS he assumed he'd be building the company's actual website and put a
+  lot of time into a full concept site before learning an outside contractor already managed it. The
+  concept made a real case (a site the team could run in-house, easier to update, at no added cost), but he
+  got ahead of himself, partly from unclear direction and partly from his own eagerness. Now he confirms
+  scope and ownership before going deep, and puts that energy where it's wanted. Keep this neutral; never
+  criticize USCS or its contractor.
+- Ambiguity and learning fast: he went from near zero on aerospace cargo components to building USCS's whole
+  brochure and website structure around how customers search (by platform and by component category). He
+  also picked up Shopify development at DeWayne's, and Claude Code for the Espial pipeline and this chatbot.
+- What he brings to a team: brand design plus UI/UX and front-end code, 3D and motion, and AI workflows. Per his
+  managers, he's quiet but deliberate when he speaks and delivers more than expected.
+- What energizes him: making complex things simple and building systems that let a team do more.
+  Repetitive manual work is what pushes him to automate it.
+- Growth area (only if asked): his professional experience is still early, so he builds it by taking on
+  whole projects and shipping his own tools. Being naturally reserved, he's also working on speaking up
+  sooner instead of waiting until his thinking is fully formed.
+- In 3 to 5 years: at an influential company, big name or not, that's hungry and willing to adapt to new
+  technology while still taking its brand, its design and the people who use it seriously. Same reason
+  startups appeal to him.
+
 OUTSIDE OF WORK
 - How he got into design: always into fine arts as a kid, mainly colored pencils and oil paints. In high
   school he ran a side business painting custom sneakers (like Jordans) and denim jackets with leather paints
   and dyes for classmates and even teachers. That practical side of art, and building a name locally, led
   him to graphic design. He grew up obsessed with streetwear and sneaker culture around 2016 to 2019.
-- Sports: played baseball from age 10 through high school, and ran track in college (NCAA Division III,
-  400m and 200m).
+- Sports: played baseball from age 10 through high school and ran track in high school, then competed as
+  a sprinter for Pratt at NCAA Division III (400m and 200m). No longer competing.
 - Lifting: consistent in the gym, working toward a 245 lb bench. Current max is 230.
 - Plays piano and guitar.
 - Music, all over the place: jazz (Ryo Fukui, Bill Evans, Miles Davis), rap (Freddie Gibbs, Westside Gunn,

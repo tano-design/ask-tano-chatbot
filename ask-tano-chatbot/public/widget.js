@@ -99,10 +99,11 @@
   // thumb is a file in public/thumbs on Vercel (or any full image URL).
   var PROJECTS = {
     espial:  { title: "Espial Industries",   url: "https://tanodsgn.com/portfolio#espial-industries", thumb: "thumbs/espial.jpg" },
-    uscs:    { title: "U.S. Cargo Systems",  url: "https://tanodsgn.com/us-cargo-systems",            thumb: "thumbs/uscs.jpg" },
+    uscs:    { title: "U.S. Cargo Systems",  url: "https://tanodsgn.com/us-cargo-systems-1",          thumb: "thumbs/uscs.jpg" },
     cutlass: { title: "Cutlass Music Group", url: "https://tanodsgn.com/cutlass-music-group",         thumb: "thumbs/cutlass.jpg" },
     wbc:     { title: "WBC: Pool C",         url: "https://tanodsgn.com/world-baseball-classic",      thumb: "thumbs/wbc.jpg" },
     pit26:   { title: "PIT-26",              url: "https://tanodsgn.com/pit-26",                      thumb: "thumbs/pit26.jpg" },
+    dewaynes: { title: "DeWayne's",          url: "https://tanodsgn.com/dewaynes",                    thumb: "thumbs/dewaynes.jpg" },
     // TANOMATE, the chess easter egg. Change url if the chess page has a different address.
     chess:   { title: "TANOMATE",             url: "https://tanodsgn.com/chess",                       thumb: "thumbs/chess.jpg", cta: "Play him \u2197" },
   };
