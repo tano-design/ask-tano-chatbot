@@ -146,11 +146,14 @@
     /* Launcher pill */
     .launcher {
       position: fixed; bottom: ${EDGE}; ${SIDE}: ${EDGE}; z-index: 2147483000;
-      display: inline-flex; align-items: center; gap: 10px;
-      background: var(--pill-bg); color: var(--pill-fg); border: 1px solid var(--pill-line);
-      padding: 12px 16px 12px 14px; border-radius: ${RADIUS};
-      font: 500 ${PILL_SIZE}/1 ${PILL_FONT}; font-variation-settings: "MONO" ${TITLE_MONO}; letter-spacing: ${TITLE_TRACKING}; word-spacing: .12em; text-transform: uppercase;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 32px; box-sizing: border-box;
+      background: var(--pill-bg); color: var(--pill-fg); border: 1px solid rgba(255,255,255,.32);
+      padding: 0 12px; border-radius: 0;
+      font: 500 11px/1 ${PILL_FONT}; letter-spacing: .08em; text-transform: uppercase;
     }
+    .light .launcher { border-color: rgba(25,25,25,.32); }
+    .launcher:hover, .launcher:focus-visible { background: rgb(64,64,64); color: #e78cf9; border-color: #e78cf9; }
+    .light .launcher:hover, .light .launcher:focus-visible { color: #fff; border-color: #9b36b3; }
     /* Glitch hover, same as the buttons on tanodsgn.com (.button-14) */
     .launcher, .send { position: relative; overflow: hidden; }
     .launcher { position: fixed; }
@@ -160,7 +163,7 @@
     /* keep the pill's dot and text above the glitch layer, so the text stays white */
     .launcher > * { position: relative; z-index: 1; }
     .launcher::after { z-index: 0; }
-    .launcher:hover::after, .launcher:focus-visible::after { animation: glitch-pill .45s steps(1, end) forwards; }
+    .launcher:hover::after, .launcher:focus-visible::after { animation: glitch-dark .45s steps(1, end) forwards; }
     .light .launcher:hover::after, .light .launcher:focus-visible::after { animation: glitch-pill-light .45s steps(1, end) forwards; }
     .send:not(:disabled):hover::after, .send:focus-visible::after { animation: glitch-dark .45s steps(1, end) forwards; }
     .launcher:hover .dot, .launcher:focus-visible .dot { animation: glitch-dot .45s steps(1, end) forwards; }
@@ -179,20 +182,7 @@
       85%  { background-color: rgba(0, 0, 0, 0.3); }
       100% { background-color: rgba(0, 0, 0, 0.3); }
     }
-    /* same flicker, settling on #777777 at 30% */
-    @keyframes glitch-pill {
-      0%   { background-color: rgba(255, 255, 255, 0); }
-      10%  { background-color: rgba(255, 255, 255, 0.35); }
-      20%  { background-color: rgba(0, 0, 0, 0.35); }
-      30%  { background-color: rgba(255, 255, 255, 0.3); }
-      40%  { background-color: rgba(0, 0, 0, 0.4); }
-      52%  { background-color: rgba(255, 255, 255, 0.22); }
-      62%  { background-color: rgba(0, 0, 0, 0.35); }
-      75%  { background-color: rgba(255, 255, 255, 0.12); }
-      85%  { background-color: rgba(119, 119, 119, 0.3); }
-      100% { background-color: rgba(119, 119, 119, 0.3); }
-    }
-    /* light mode pill: flickers through greys, settles on #AEAEAE */
+    /* light mode pill: flickers through greys, settles on purple */
     @keyframes glitch-pill-light {
       0%   { background-color: rgba(191, 191, 191, 0); }
       10%  { background-color: #a6a6a6; }
@@ -201,9 +191,9 @@
       40%  { background-color: #e3e3e3; }
       52%  { background-color: #9e9e9e; }
       62%  { background-color: #d2d2d2; }
-      75%  { background-color: #b3b3b3; }
-      85%  { background-color: #AEAEAE; }
-      100% { background-color: #AEAEAE; }
+      75%  { background-color: rgba(231,140,249,.7); }
+      85%  { background-color: rgb(231,140,249); }
+      100% { background-color: rgb(231,140,249); }
     }
     /* dot flickers between darker and lighter purple, no movement */
     @keyframes glitch-dot {
