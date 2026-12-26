@@ -167,6 +167,13 @@
     .light .launcher:hover::after, .light .launcher:focus-visible::after { animation: glitch-pill-light .45s steps(1, end) forwards; }
     .send:not(:disabled):hover::after, .send:focus-visible::after { animation: glitch-dark .45s steps(1, end) forwards; }
     .launcher:hover .dot, .launcher:focus-visible .dot { animation: glitch-dot .45s steps(1, end) forwards; }
+    /* light mode hover fills purple, so the dot flickers to white to stay visible */
+    .light .launcher:hover .dot, .light .launcher:focus-visible .dot { animation: glitch-dot-light .45s steps(1, end) forwards; }
+    @keyframes glitch-dot-light {
+      0%, 20%, 40%, 62% { background-color: ${DOT_COLOR}; }
+      10%, 30%, 52%, 75% { background-color: ${DOT_DARK}; }
+      85%, 100% { background-color: #fff; }
+    }
     /* start-over and close: only the icon glitches, no box */
     .tools button:hover, .tools button:focus-visible { animation: glitch-icon .45s steps(1, end) forwards; }
 
