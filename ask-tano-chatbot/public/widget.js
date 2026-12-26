@@ -153,6 +153,7 @@
     }
     .light .launcher { border-color: rgba(25,25,25,.32); }
     .launcher:hover, .launcher:focus-visible { background: rgb(64,64,64); color: #e78cf9; border-color: #e78cf9; }
+    .launcher:focus-visible { outline: none; } /* the fill already shows focus, like the site buttons */
     .light .launcher:hover, .light .launcher:focus-visible { color: #fff; border-color: #9b36b3; }
     /* Glitch hover, same as the buttons on tanodsgn.com (.button-14) */
     .launcher, .send { position: relative; overflow: hidden; }
