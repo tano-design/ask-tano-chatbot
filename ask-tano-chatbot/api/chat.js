@@ -14,10 +14,10 @@ const RATE_LIMIT = 15;              // messages per visitor...
 const RATE_WINDOW_MS = 60 * 60_000; // ...per hour
 
 // Sites allowed to talk to this API. Set ALLOWED_ORIGINS in Vercel to override,
-// comma-separated, e.g. "https://tanodsgn.com,https://www.tanodsgn.com"
+// comma-separated, e.g. "https://tanodsgn.com,https://www.tanodsgn.com,https://tanodsgn-copy.cargo.site"
 const ALLOWED_ORIGINS = (
   process.env.ALLOWED_ORIGINS ||
-  "https://tanodsgn.com,https://www.tanodsgn.com"
+  "https://tanodsgn.com,https://www.tanodsgn.com,https://tanodsgn-copy.cargo.site"
 )
   .split(",")
   .map((s) => s.trim().replace(/\/$/, ""))
