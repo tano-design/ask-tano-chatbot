@@ -4,6 +4,7 @@
 
 import Anthropic from "@anthropic-ai/sdk";
 import { SYSTEM_PROMPT } from "../lib/system-prompt.js";
+import { guideNote } from "../lib/guides.js";
 
 // ── Settings you might tweak ────────────────────────────────────────────────
 const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
@@ -128,6 +129,9 @@ export async function POST(request) {
     return reply(400, `Messages must be text under ${MAX_MESSAGE_CHARS} characters.`, cors);
   }
 
+  // What the Bogeys can point at on this page. Kept out of the cached notes, since it changes from page to page.
+  const guides = guideNote(body.guides);
+
   // Stream Claude's answer straight through to the visitor as it's written.
   const encoder = new TextEncoder();
   const stream = new ReadableStream({
@@ -139,7 +143,8 @@ export async function POST(request) {
           output_config: { effort: "low" }, // short, fast, cheap answers suit a chat widget
           // Prompt caching: your bio is identical for every visitor, so Claude keeps it ready for 5 minutes
           // and repeat reads cost about a tenth. Answers are exactly the same either way.
-          system: [{ type: "text", text: SYSTEM_PROMPT + "\n" + FOLLOWUP_INSTRUCTIONS, cache_control: { type: "ephemeral" } }],
+          system: [{ type: "text", text: SYSTEM_PROMPT + "\n" + FOLLOWUP_INSTRUCTIONS, cache_control: { type: "ephemeral" } },
+            ...(guides ? [{ type: "text", text: guides }] : [])],
           messages,
           // If the model declines a message for safety reasons, retry on a fallback model.
           betas: ["server-side-fallback-2026-07-01"],
