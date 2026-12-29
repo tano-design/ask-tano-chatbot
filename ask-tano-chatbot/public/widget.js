@@ -106,6 +106,8 @@
     dewaynes: { title: "DeWayne's",          url: "https://tanodsgn.com/dewaynes",                    thumb: "thumbs/dewaynes.jpg" },
     // TANOMATE, the chess easter egg. Change url if the chess page has a different address.
     chess:   { title: "TANOMATE",             url: "https://tanodsgn.com/chess",                       thumb: "thumbs/chess.jpg", cta: "Play him \u2197" },
+    // No Joy opens over the page through the Bogey box (tanodsgn.com repo, bogeys/bogey-box.js), so it has no url. Desktop only, like the box.
+    nojoy:   { title: "No Joy",               play: true,                                             thumb: "thumbs/nojoy.jpg", cta: "Play it \u2197" },
   };
 
   // Secret code words: typing one of these (on its own) skips the AI and challenges the visitor to chess.
@@ -529,7 +531,7 @@
     var projects = [], re = /%%PROJECT:\s*([a-z0-9-]+)\s*%%/gi, pm;
     while ((pm = re.exec(raw))) {
       var id = pm[1].toLowerCase();
-      if (PROJECTS[id] && projects.indexOf(id) < 0) projects.push(id);
+      if (usable(id) && projects.indexOf(id) < 0) projects.push(id);
     }
     return { text: text, follow: follow, projects: projects.slice(0, 2) };
   }
@@ -637,13 +639,25 @@
       });
   }
 
+  // Cards this visitor can use: No Joy needs the Bogey box, which only runs on desktop.
+  function usable(id) {
+    return !!PROJECTS[id] && !(PROJECTS[id].play && matchMedia("(max-width: 759px), (pointer: coarse)").matches);
+  }
+
+  // Ask the Bogey box to open No Joy over the page. The box can load a moment after TanoLLM, so give it a few tries.
+  function playNoJoy(tries) {
+    var box = window.__tanoBogeys;
+    if (box && box.play) box.play();
+    else if (tries > 0) setTimeout(function () { playNoJoy(tries - 1); }, 250);
+  }
+
   function cardList(ids) {
     var wrap = document.createElement("div");
     wrap.className = "cards";
     ids.forEach(function (id) {
       var pr = PROJECTS[id];
       var a = document.createElement("a");
-      a.className = "card"; a.href = pr.url;
+      a.className = "card"; a.href = pr.url || "#";
       var img = document.createElement("img");
       img.src = /^https?:/.test(pr.thumb) ? pr.thumb : BASE + "/" + pr.thumb;
       img.alt = ""; img.loading = "lazy";
@@ -655,6 +669,7 @@
       a.onclick = function (e) {
         e.preventDefault();
         track("tanollm_project_click", { project: id });
+        if (pr.play) { save(); playNoJoy(12); return; }
         // On phones the chat covers the screen, so close it to reveal the project page,
         // and remember it as closed so it doesn't pop back open if the page reloads.
         if (isFullScreen()) setOpen(false);
@@ -702,7 +717,7 @@
       var q = document.createElement("div"); q.className = "q"; q.textContent = t.q;
       var a = document.createElement("div"); a.className = "a"; a.innerHTML = linkify(t.a);
       turn.appendChild(q); turn.appendChild(a);
-      var ids = (t.projects || []).filter(function (id) { return PROJECTS[id]; });
+      var ids = (t.projects || []).filter(usable);
       if (ids.length) turn.appendChild(cardList(ids));
       if (i === turns.length - 1 && lastFollow.length) {
         var f = document.createElement("div"); f.className = "follow";
