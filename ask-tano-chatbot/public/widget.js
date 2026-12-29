@@ -533,7 +533,9 @@
       var id = pm[1].toLowerCase();
       if (usable(id) && projects.indexOf(id) < 0) projects.push(id);
     }
-    return { text: text, follow: follow, projects: projects.slice(0, 2) };
+    var guides = [], rg = /%%GUIDE:\s*([a-z0-9-]+)\s*%%/gi, gm;
+    while ((gm = rg.exec(raw))) guides.push(gm[1].toLowerCase());
+    return { text: text, follow: follow, projects: projects.slice(0, 2), guides: guides.slice(0, 3) };
   }
 
   async function ask(text, source) {
@@ -586,7 +588,7 @@
       var res = await fetch(API, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: history }),
+        body: JSON.stringify({ messages: history, guides: bogeyGuides() }),
       });
       if (!res.ok || !res.body) {
         raw = (await res.text()) || "Something went wrong. Try again in a moment.";
@@ -606,6 +608,7 @@
     out.innerHTML = linkify(parsed.text);
     out.classList.remove("typing");
     if (parsed.projects.length) turn.appendChild(cardList(parsed.projects));
+    if (parsed.guides && parsed.guides.length) sendBogeys(parsed.guides);
     if (parsed.text) {
       history.push({ role: "assistant", content: parsed.text });
       turns.push({ q: text, a: parsed.text, projects: parsed.projects });
@@ -649,6 +652,15 @@
     var box = window.__tanoBogeys;
     if (box && box.play) box.play();
     else if (tries > 0) setTimeout(function () { playNoJoy(tries - 1); }, 250);
+  }
+
+  // What the Bogeys can point at on this page (none on phones, or while they are busy), and sending them there.
+  function bogeyGuides() {
+    var box = window.__tanoBogeys;
+    try { return box && box.guides && !matchMedia("(max-width: 759px), (pointer: coarse)").matches ? box.guides() : []; } catch (e) { return []; }
+  }
+  function sendBogeys(ids) {
+    try { track("tanollm_guide", { guides: ids.join(",") }); window.__tanoBogeys.guide(ids); } catch (e) {}
   }
 
   function cardList(ids) {
