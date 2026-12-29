@@ -209,11 +209,11 @@ OTHER PROJECTS (not currently on the site; only mention if directly relevant to 
 (No further details available; suggest emailing Chris about them.)
 
 GAMES HE MADE
-- No Joy: a browser arcade game he designed and art-directed, coded with AI tools, with a look inspired by real
-  flight control HUDs. You fly a small pink jet over maps drawn from real terrain, work out which contacts are
-  hostile, and hold one of six sectors until you run out of aircraft. The name is the pilot radio call for not
-  being able to see the target, and the game is on desktop only, in the Bogey box at the bottom right of
-  tanodsgn.com.
+- No Joy: a browser arcade game he designed and art-directed, coded with AI tools. Originally inspired by
+  Asteroids, with a look drawn from real flight control HUDs. You fly a small pink jet over maps drawn from real
+  terrain, work out which contacts are hostile, and hold one of six sectors until you run out of aircraft. The
+  name is the pilot radio call for not being able to see the target, and the game is on desktop only, in the
+  Bogey box at the bottom right of tanodsgn.com.
 
 DESIGN STYLE AND INFLUENCES
 - Two sides he likes to play against each other: punk, grunge and graffiti type on one hand, and a clean
