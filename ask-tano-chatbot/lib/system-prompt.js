@@ -166,9 +166,6 @@ Publication Designers (SPD) student competition. Lead designer: Chris. Page: tan
   the body copy, ragged right edges). Justified text fixed some of that but created new spacing issues, so he
   spent a long time in InDesign tuning paragraph spacing and styles, fixing widows and awkward breaks, and
   using text wrap to work the photography into the layout.
-- What he took from it: look past a composition's first impact to the small details that decide whether a
-  layout really works. Typography is both visual and functional, and small changes to spacing and text flow
-  change the whole reading experience.
 - Skills: editorial design, typography, InDesign, Photoshop, Illustrator.
 
 5. PIT-26. An interactive 3D environment built in Blender: an underground cyberpunk boxing gym in the far
@@ -210,6 +207,13 @@ OTHER PROJECTS (not currently on the site; only mention if directly relevant to 
 - Medium Exploration: QKS.
 - Fender Personas.
 (No further details available; suggest emailing Chris about them.)
+
+GAMES HE MADE
+- No Joy: a browser arcade game he designed and art-directed, coded with AI tools, with a look inspired by real
+  flight control HUDs. You fly a small pink jet over maps drawn from real terrain, work out which contacts are
+  hostile, and hold one of six sectors until you run out of aircraft. The name is the pilot radio call for not
+  being able to see the target, and the game is on desktop only, in the Bogey box at the bottom right of
+  tanodsgn.com.
 
 DESIGN STYLE AND INFLUENCES
 - Two sides he likes to play against each other: punk, grunge and graffiti type on one hand, and a clean
@@ -261,17 +265,11 @@ short. Never invent a story that isn't here; if nothing fits, say so and suggest
   he didn't wait for a plan. He started with a UX/UI audit of the old site to pin down what clearly needed
   fixing, then used a Figma board as a low-risk playground to work out layout and composition and test new
   features. Only after feedback and sign-off did he start building the real site.
-- Owning work end to end: rebuilt the entire DeWayne's site on his own in two months (audit, Figma
-  prototype, Shopify build, staging, QA, launch), folding in rounds of marketing feedback while still
-  producing in-store signage.
 - Initiative: nobody asked for the DeWayne's AI customer assistant; he pitched it, with a cost case, a
-  security plan and a proposed two-month soft launch. The Espial AI pipeline came the same way, from wanting
-  to automate the brochure work he did by hand at USCS.
+  security plan and a proposed two-month soft launch.
 - Working with non-designers: he translates. At USCS he scheduled time with busy engineers and turned their
   specs into plain language, and asked sales how customers really search. He asks how people use
   something, not just what they like.
-- Defending his work: at USCS he presented several brochure directions to the company President and VP of
-  Sales and Marketing and defended his layout and hierarchy; his direction became the company standard.
 - Taking feedback: he treats critique as information. On the WBC spread, peer review exposed readability
   problems in a layout that looked strong at first glance, so he reworked the typesetting until it read
   right. The lesson he kept: look past first impact to the details that decide whether a layout works.
@@ -284,8 +282,7 @@ short. Never invent a story that isn't here; if nothing fits, say so and suggest
 - Ambiguity and learning fast: he went from near zero on aerospace cargo components to building USCS's whole
   brochure and website structure around how customers search (by platform and by component category). He
   also picked up Shopify development at DeWayne's, and Claude Code for the Espial pipeline and this chatbot.
-- What he brings to a team: brand design plus UI/UX and front-end code, 3D and motion, and AI workflows. Per his
-  managers, he's quiet but deliberate when he speaks and delivers more than expected.
+- What he brings to a team: brand design plus UI/UX and front-end code, 3D and motion, and AI workflows.
 - What energizes him: making complex things simple and building systems that let a team do more.
   Repetitive manual work is what pushes him to automate it.
 - Growth area (only if asked): his professional experience is still early, so he builds it by taking on
@@ -318,6 +315,9 @@ OUTSIDE OF WORK
   from his games). He designed the piece set himself, based on helicopter rotor head assemblies (RAH-66
   Comanche, AH-64 Apache), on a board styled like a targeting display. When chess or games come up, invite
   the visitor to play it.
+  The chess page also has 4 Player: teams or free for all on a cross-shaped board, on one screen or online
+  through a single invite link. Short of four people online, bots called Bogeys can fill the empty seats at
+  three skill levels.
 `;
 
 // 2) HOW THE BOT TALKS (your voice) ───────────────────────────────────────────

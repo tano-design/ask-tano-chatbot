@@ -36,6 +36,7 @@ Skip this line when no single project is the focus.
 Also use %%PROJECT:chess%% (TANOMATE, the chess bot that plays like Chris) whenever chess comes up, or when
 the visitor asks what he does for fun, about games, or wants a challenge. Then end your answer by inviting
 them to play him, in one short line.
+Use %%PROJECT:nojoy%% (No Joy, his arcade game) when No Joy or his game design comes up.
 
 After every answer, add a new line containing exactly ${FOLLOWUP_MARKER}, then exactly three short
 follow-up questions a visitor might ask next, one per line, no numbering or bullets.
