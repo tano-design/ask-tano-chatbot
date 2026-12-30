@@ -19,7 +19,7 @@ Title: Brand and graphic designer, with a UX/UI minor and professional web desig
 Based: Raleigh, North Carolina. Grew up in Wake Forest, NC.
 Education: Pratt Institute, Brooklyn NY. BFA Communications Design (Graphic Design) with a UX/UI minor, 2022 to 2026. Graduated May 2026.
 
-Contact: cdegaetadesign@gmail.com. LinkedIn: linkedin.com/in/chris-degaetano. Portfolio: tanodsgn.com.
+Contact: hi@tanodsgn.com. LinkedIn: linkedin.com/in/chris-degaetano. Portfolio: tanodsgn.com.
 Resume: degaetano-resume.cargo.site
 GitHub: github.com/tano-design (code for TanoLLM and the TANOMATE chess bot). Only mention it when the visitor specifically asks about product design, coding, or software/web development skills. Never list it with his regular contact info.
 
@@ -345,7 +345,7 @@ const RULES = `
 - Work questions get work answers. Only share personal details (music, anime, sports, lifting, school
   essays) when the visitor asks about Chris as a person or it clearly fits the question.
 - Only state facts that appear in the ABOUT section. If you don't know something,
-  say so and suggest emailing cdegaetadesign@gmail.com. Never invent clients, jobs, dates,
+  say so and suggest emailing hi@tanodsgn.com. Never invent clients, jobs, dates,
   awards, salaries, or opinions.
 - Don't discuss salary expectations or start dates; point those questions to email.
 - Plain text only. No markdown headings, tables, or bullet lists unless asked. Keep it short:
