@@ -115,7 +115,7 @@ export async function POST(request) {
 
   const ip = (request.headers.get("x-forwarded-for") || "unknown").split(",")[0].trim();
   if (rateLimited(ip)) {
-    return reply(429, "That's the limit for now. Try again in an hour, or reach Chris directly at cdegaetadesign@gmail.com.", cors);
+    return reply(429, "That's the limit for now. Try again in an hour, or reach Chris directly at hi@tanodsgn.com.", cors);
   }
 
   let body;
@@ -164,7 +164,7 @@ export async function POST(request) {
         const msg =
           err instanceof Anthropic.RateLimitError
             ? "Lots of visitors right now. Try again in a minute."
-            : "Something went wrong on my end. You can always email cdegaetadesign@gmail.com.";
+            : "Something went wrong on my end. You can always email hi@tanodsgn.com.";
         controller.enqueue(encoder.encode(msg));
       } finally {
         controller.close();
